@@ -32,4 +32,4 @@ The code is private; happy to walk through any of it.
 
 ### Elsewhere
 
-[LinkedIn](https://linkedin.com/in/souravs0604) · [Portfolio](https://sourav-saha-iota.vercel.app)
+[Newsletter: Watch Before You Build](https://souravsahapm.substack.com) · [LinkedIn](https://linkedin.com/in/souravs0604) · [Portfolio](https://sourav-saha-iota.vercel.app)
