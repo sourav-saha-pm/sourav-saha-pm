@@ -1,10 +1,12 @@
 ## Hi, I'm Sourav
 
-Principal Product Manager building enterprise AI for retail and CPG, based in Bengaluru.
+Principal Product Manager building AI agents and assistants that people trust enough to use every day. Based in Bengaluru.
 
-I've spent 10+ years in product, the last 6 on AI that buyers renew and users trust. At SymphonyAI I lead the CINDE AI assistants, which grew from $10M to $50M ARR with ~12,000 weekly users. Before that I took Asper.ai's revenue growth management platform from 0 to $18M ARR across four regions.
+I start with how people actually work. Two weeks of shadowing users led me to rebuild a planning agent around checkpoints and human approvals, and task completion rose from 23% to 71%. Usage analysis by role showed where each type of user was stuck. The fixes lifted task completion by 50 points for one group and repeat usage by 30% for another.
 
-I build to think. The projects below are working prototypes I use to test product calls about agents: what the model should and shouldn't do, where a person approves, and how you'd know it's working.
+Over 10+ years I've taken AI products from zero to scale. At SymphonyAI, that's AI assistants that grew from $10M to $50M ARR with ~12,000 weekly users. At Asper.ai, it was an AI planning platform that went from 0 to $18M ARR across four regions.
+
+I build to test my own calls. The projects below are working prototypes for questions about agents: what the model should and shouldn't do, where a person approves, and how you'd know it's working.
 
 ### What I'm building
 
@@ -17,13 +19,14 @@ The code is private; happy to walk through any of it.
 
 ### What I believe about AI products
 
+- **Watch before you build.** Shadowing and usage data tell you more than feature requests.
 - **Numbers come from code, words from the model.** If a figure can't be traced to evidence, it doesn't ship.
 - **Autonomy is earned.** Start with drafts and human approval, then promote actions as the track record builds.
 - **Evals are the spec.** Golden sets, LLM-as-judge and regression runs decide what's ready, not demos.
 
 ### Toolkit
 
-**Product:** discovery and persona-level usage analysis, platform strategy, pricing and go-to-market, release quality bars
+**Product:** discovery (user shadowing, usage analysis by role), platform strategy, pricing and go-to-market, release quality bars
 **AI:** agentic workflows (LangGraph), hybrid RAG (BM25 + dense, re-ranking), LLM evaluation, human-in-the-loop design
 **Build:** Next.js, TypeScript, Python, SQL, Vercel AI SDK and AI Gateway, n8n, Neon Postgres
 
